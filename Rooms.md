@@ -7,14 +7,18 @@ There are 10 rooms bundled within the engine, but **only 5 would matter most to 
 - room_gameover
 
 ## rDebug
-Inside this room contains the debug object of this engine, you may view the list of rooms, listen to list of audio, internal or external, and view sprites autosized to fit to screen (Nine-slice sprites are not displayed correctly and the issue will be fixed in future versions)
+Inside this room contains the debug object of this engine, you may view the list of rooms, listen to list of audio, internal or external, and view sprites autosized to fit to screen 
+> [!CAUTION]
+> Nine-slice sprites are not displayed correctly and the issue will be fixed in future versions.
 This is the **default** room for the engine as set in `oGlobal` Game Start Event.
 
 ## rInitalize
-This room is just a dummy room for the game to initalize itself and uninitalize itself(if required) to set up variables and ***must not be removed and should remain as the first room***
-There should be a home icon displayed on the left if the room is the first room as shown below
+This room is just a dummy room for the game to initalize itself and uninitalize itself(if required) to set up variables.
+> [!WARNING]
+> This room must not be removed and should remain as the first room
+> There should be a home icon displayed on the left if the room is the first room as shown below
 
-![image](https://github.com/RTFTR/Coalition-Engine/assets/83062244/bf6d06c3-7abb-4575-abbc-22bb91ac0b47)
+> ![image](https://github.com/RTFTR/Coalition-Engine/assets/83062244/bf6d06c3-7abb-4575-abbc-22bb91ac0b47)
 
 ## rIntro
 Room for the normal menu sequence of Undertale. ~(Which I know almost none of you use)~
