@@ -4,16 +4,16 @@ The following are the global scripts that you can search them in the asset brows
 > 
 > `function foo() {}`
 > In this case, 'foo'.
-### Misc
+## Misc
 - `Initalize`
 - `Enums_And_Macros`
 - `Scribble_Events`
 - `Texts`
-### Datas
+## Datas
 - `Languages`
 - `Overworld Rooms`
 - `__Player`
-### Battle
+## Battle
 - `__Battle`
 - `__Board`
 - `__Enemy`
@@ -25,17 +25,17 @@ The following are the global scripts that you can search them in the asset brows
 - `Bullet_Functions`
 - `Green_Soul_Related_Functions`
 - `Make_Platform`
-### Overworld
+## Overworld
 - `Box`
 - `Cell`
 - `Culling`
 - `Overworld`
-### Global
+## Global
 - `__Audio`
 - `__Camera`
 - `Borders`
 - `Debug`
-### Special Scripts
+## Special Scripts
 - `__Duster_Data_Aquiring`
 - `Calculation`
 - `Drawing`
@@ -46,3 +46,10 @@ The following are the global scripts that you can search them in the asset brows
 - `Special_Functions`
 - `Strings`
 - `Surfaces`
+
+### `Initalize()`
+Initalizes the game.
+Returns: `N/A`
+| Argument Name | Type | Usage |
+| --- | --- | --- |
+| `N/A` | `N/A` | `N/A` |
